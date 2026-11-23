@@ -1,15 +1,16 @@
 {
 	"nodes":[
 		{"id":"g-foyer","type":"group","x":-760,"y":-1000,"width":1100,"height":760,"color":"1","label":"FOYER"},
+		{"id":"g-chrono","type":"group","x":-180,"y":-180,"width":1220,"height":540,"label":"CHRONOLOGIE"},
 		{"id":"g-aide","type":"group","x":-1500,"y":-1000,"width":640,"height":925,"label":"MODE D'EMPLOI"},
-		{"id":"g-chrono","type":"group","x":-180,"y":-180,"width":1220,"height":380,"label":"CHRONOLOGIE"},
-		{"id":"g-futures","type":"group","x":-760,"y":260,"width":900,"height":460,"color":"2","label":"PISTES À EXPLORER"},
-		{"id":"g-mortes","type":"group","x":180,"y":260,"width":860,"height":460,"label":"PISTES ÉCARTÉES"},
+		{"id":"g-futures","type":"group","x":-1280,"y":560,"width":900,"height":460,"color":"2","label":"PISTES À EXPLORER"},
+		{"id":"g-mortes","type":"group","x":-280,"y":560,"width":860,"height":460,"label":"PISTES ÉCARTÉES"},
+		{"id":"g-lieux","type":"group","x":-760,"y":-180,"width":540,"height":540,"color":"4","label":"LIEUX"},
 		{"id":"g-veh","type":"group","x":400,"y":-1000,"width":640,"height":360,"color":"3","label":"VÉHICULE"},
-		{"id":"g-lieux","type":"group","x":-760,"y":-180,"width":540,"height":380,"color":"4","label":"LIEUX"},
 		{"id":"g-cpt","type":"group","x":400,"y":-560,"width":640,"height":320,"color":"5","label":"COMPTES EN LIGNE"},
 		{"id":"c-cliente","type":"text","text":"**Annabelle PICARD**\nCliente, propriétaire du véhicule.\nVit avec plusieurs personnes.\n\nSource : mail de la cliente","x":-720,"y":-940,"width":300,"height":160,"color":"1"},
 		{"id":"c-veh","type":"text","text":"**Véhicule de la cliente**\nMotorisation diesel\n\nSource : mail de la cliente","x":440,"y":-940,"width":260,"height":140,"color":"3"},
+		{"id":"c-sympt","type":"text","text":"**Anomalies signalées**\n- consommation de diesel en hausse\n- usure anormale des pneus\n- kilométrage supérieur à l'usage\n- siège et radio déréglés\n- véhicule déplacé une fois\n\nSource : mail de la cliente","x":740,"y":-980,"width":280,"height":300,"color":"3"},
 		{"id":"c-mail","type":"text","text":"**Mail de la cliente**\nPoint de départ de l'enquête","x":-140,"y":-120,"width":260,"height":90,"color":"6"},
 		{"id":"a-modele","type":"text","text":"**Titre**\nInformation trouvée.\n\nSource : URL\nMéthode : recherche ou outil utilisé\nDate : JJ/MM/AAAA\nPar {Prénom}","x":-1470,"y":-870,"width":580,"height":170,"color":"5"},
 		{"id":"a-legende","type":"text","text":"## Légende","x":-1470,"y":-670,"width":580,"height":60},
@@ -24,8 +25,7 @@
 		{"id":"lb-1","type":"text","text":"B","x":-1010,"y":-220,"width":120,"height":50},
 		{"id":"la-2","type":"text","text":"A","x":-1470,"y":-150,"width":120,"height":50},
 		{"id":"lb-2","type":"text","text":"B","x":-1010,"y":-150,"width":120,"height":50},
-		{"id":"a-modele-titre","type":"text","text":"## Carte modèle","x":-1470,"y":-940,"width":580,"height":60},
-		{"id":"c-sympt","type":"text","text":"**Anomalies signalées**\n- consommation de diesel en hausse\n- usure anormale des pneus\n- kilométrage supérieur à l'usage\n- siège et radio déréglés\n- véhicule déplacé une fois\n\nSource : mail de la cliente","x":740,"y":-980,"width":280,"height":300,"color":"3"}
+		{"id":"a-modele-titre","type":"text","text":"## Carte modèle","x":-1470,"y":-940,"width":580,"height":60}
 	],
 	"edges":[
 		{"id":"e1","fromNode":"c-cliente","fromSide":"right","toNode":"c-veh","toSide":"left","color":"4","label":"propriétaire"},
