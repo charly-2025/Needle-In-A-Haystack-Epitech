@@ -7,7 +7,7 @@ Enquêteurs : Baptiste et Charly (PI_Tech). Enquête du 24/11/2026 au 06/12/2026
 
 ## 1. Résumé
 
-- **Qui utilise la voiture ?** Camille MARTIN, frère de la cliente, au moins deux fois et sans permis valide (**établi**)[^irc-secret]. Le reste des trajets s'expliquerait par la cliente elle-même, qui conduirait en état de somnambulisme sous zolpidem (**hypothèse**)[^traitement] [^somnambulisme] [^rcp].
+- **Qui utilise la voiture ?** Camille MARTIN, frère de la cliente, au moins deux fois et sans permis valide (**établi**)[^irc-secret]. Le reste des trajets s'expliquerait par la cliente elle-même, qui conduirait en état de somnambulisme sous zolpidem (**hypothèse**)[^traitement] [^somnambulisme] [^rcp]. Autre piste : la voiture a pu rester à la disposition de Camille pendant les vacances du couple en Albanie, fin juillet (**hypothèse**)[^gps-alain] [^vacances].
 - **Pourquoi ?** Camille : « j'avais besoin de bouger » (sans emploi, ambiance pesante à la maison)[^irc-secret].
 - **Qui est au courant ?** Charles PICARD, fils de la cliente, qui couvre Camille (**probable**)[^irc-secret]. Le mari est témoin des crises de somnambulisme[^somnambulisme].
 
@@ -17,7 +17,7 @@ Annabelle PICARD constate depuis plusieurs mois une forte hausse de sa consommat
 
 ## 3. Méthode
 
-Enquête passive en sources ouvertes : lecture de profils publics (Mastodon, Facebook, LinkedIn, Bluesky, Pixelfed), recherche de pseudonymes (maigret), lecture de dépôts GitHub publics et de leur historique, lecture du serveur IRC public de Camille. Démarche : partir du mail et du compte Mastodon de la cliente, suivre les comptes liés, archiver chaque preuve dans `Preuves/`, puis recouper les dates et les sources. Aucun contact, aucun message, aucune tentative d'intrusion, aucune recherche sur les auteurs réels ou l'infrastructure.
+Enquête passive en sources ouvertes : lecture de profils publics (Mastodon, Facebook, LinkedIn, Bluesky, Pixelfed), recherche de pseudonymes (maigret), lecture de dépôts GitHub publics et de leur historique, lecture du serveur IRC public de Camille, archives de la Wayback Machine, métadonnées des photos (exiftool), recherche d'adresses email (Maltego, Epieos). Démarche : partir du mail et du compte Mastodon de la cliente, suivre les comptes liés, archiver chaque preuve dans `Preuves/`, puis recouper les dates et les sources. Aucun contact, aucun message, aucune tentative d'intrusion, aucune recherche sur les auteurs réels ou l'infrastructure.
 
 Points à justifier :
 - **Salons IRC protégés** : les clés étaient publiées en clair (commentaire du fichier public `script.js`[^script], fichier `.env` dans l'historique public du dépôt `irc-ufotopia`[^repo-irc]). Lecture seule, clés non reproduites.
@@ -32,15 +32,18 @@ Points à justifier :
 | **Camille MARTIN**, frère | Vit chez elle, sans emploi[^irc-secret]. Comptes : `camille_martin_90`, `Cam-Code-90`, `Ell1maCipher`[^masto-camille] [^gh-camille] [^irc-info]. Permis invalidé depuis 2019[^permis] [^sans-permis] | Établi : au moins 2 trajets (6.1) |
 | **Charles PICARD**, fils | Étudiant en informatique[^cv-charles]. Pseudonyme `driftptr`, probable (chemin `/Users/charles.picard/` dans son dépôt, « ma mère »)[^gh-driftptr] [^irc-secret] | Au courant, garde le secret |
 | **Chloé PICARD**, fille | Étudiante en mode[^masto-chloe] | Aucun élément |
-| **Alain PICARD**, mari (`@apicard1`) | Traducteur indépendant à Strasbourg[^site-alain]. Témoin des crises de somnambulisme[^somnambulisme] [^masto-apicard] | Aucun élément |
+| **Alain PICARD**, mari (`@apicard1`) | Traducteur indépendant à Strasbourg[^site-alain]. Témoin des crises de somnambulisme[^somnambulisme] [^masto-apicard]. En vacances en Albanie fin juillet (photo géolocalisée du 30/07)[^gps-alain] [^vacances] | Aucun élément ; absent d'Alsace fin juillet (voir 8) |
 
-Entourage : Jean Benoit, voisin, qui dit noter « TOUT depuis des mois » la nuit dans la rue[^vol-carburant] ; Sandrine Keller, qui échange avec le mari en ligne[^keller].
+Entourage : Jean Benoit, voisin, qui dit noter « TOUT depuis des mois » la nuit dans la rue[^vol-carburant] ; Sandrine Keller, qui échange avec le mari en ligne, notamment sous un post qu'il a ensuite supprimé (voir 8)[^keller] [^post-supprime].
 
 ## 5. Chronologie
 
 | Date             | Fait                                                     | Source                         |
 | ---------------- | -------------------------------------------------------- | ------------------------------ |
 | 09/12/2019       | Permis de Camille invalidé                               | [^permis]                      |
+| 21/07/2026       | Annabelle annonce des vacances en famille                | [^vacances]                    |
+| 30/07/2026       | Alain en Albanie (photo géolocalisée) ; post de vacances supprimé ensuite | [^gps-alain] [^post-supprime] |
+| 04/08/2026       | Annabelle : « Ces vacances nous ont vraiment fait du bien » | [^vacances]                 |
 | 07/08/2026       | Annabelle commence un traitement (zolpidem, sertraline)  | [^traitement]                  |
 | 12/08/2026       | Éclipse : Camille prend la voiture, Annabelle la cherche | [^irc-secret]                  |
 | 13 et 14/08/2026 | Camille publie ses photos de l'éclipse à Wolxheim        | [^masto-camille] [^fb-eclipse] |
@@ -73,6 +76,7 @@ Aucune source ne montre Annabelle au volant : c'est une hypothèse.
 | Le mari et Sandrine Keller | Aucun lien avec la voiture trouvé, pas complètement écartée[^keller] |
 | Instagram `@cam_90`, `@camille_martin` | Sans lien avec Camille[^insta] |
 | La vidéo du .onion montre le « haunted hotel » | Copie de la vidéo publique « 11B-X-1371 » (2015, Pologne)[^11b] |
+| Comptes `tatianapicard` et `marymcaly23` (Mary demande la voiture d'Annabelle) | Créés le 02/12/2026, ils ne dialoguent qu'entre eux ; aucune interaction d'Annabelle ou de la famille : jugés fictifs[^faux-comptes] |
 
 ## 8. Zones d'ombre
 
@@ -82,6 +86,8 @@ Aucune source ne montre Annabelle au volant : c'est une hypothèse.
 - `driftptr` signe ses commits `driftptr@proton.me`, alors que le CV de Charles donne `chrlspicard@proton.me` : le lien entre les deux reste probable, pas prouvé[^gh-driftptr] [^cv-charles].
 - Le pastebin cité par Camille : non trouvé[^irc-secret]. Le seul pastebin trouvé, celui d'Alain (03/08, liste d'outils de traduction), n'a pas de rapport avec l'affaire[^paste-alain].
 - Les notes nocturnes du voisin Jean Benoit : non publiées à notre connaissance[^vol-carburant].
+- **La voiture pendant les vacances** : le couple était en Albanie fin juillet[^gps-alain] [^vacances]. Si la voiture est restée à Mundolsheim, Camille, qui vit à la maison, l'avait à disposition pendant environ deux semaines, ce qui pourrait expliquer une partie des kilomètres. Si elle est partie avec eux, le trajet (1 899 km aller, environ 3 800 km aller-retour[^osm-albanie]) pèserait aussi dans l'usure. Aucune source ne permet de trancher.
+- **Le post supprimé d'Alain** : le 30/07, il publie un selfie de vacances (« Ça fait du bien de déconnecter un peu du boulot. Mais qui est sur Mastodon fin juillet ? #vacances ») puis le supprime. Sandrine Keller y avait répondu « ça te va bien, et mes photos tu as aimé ? », et Alain « Elles sont très bien, ça m'a fait très plaisir ! » ; ces deux réponses sont toujours visibles[^post-supprime] [^keller]. La raison de la suppression est inconnue. Ils exercent le même métier (localisation) : rien ne montre un lien autre que professionnel.
 
 **Découvertes annexes** : Camille gère un compte caché, `Ell1maCipher`, et a simulé des attaques contre son propre profil[^irc-secret] ; son CV LinkedIn affiche « permis B »[^linkedin-camille].
 
@@ -117,3 +123,8 @@ Consultées du 24/11/2026 au 06/12/2026. Captures dans `Preuves/`.
 [^osm]: OpenStreetMap (OSRM), Mundolsheim à Wolxheim : 20,6 km.
 [^onion]: `qqugltfnewk5mmetrmjnsugoeh5ycsphly6jrblpg6exkivcesyovgid.onion` (adresse donnée dans `#secret`). `Preuves/onion_*`
 [^11b]: https://en.wikipedia.org/wiki/11B-X-1371
+[^vacances]: Posts Mastodon d'Annabelle du 21/07/2026 (« Bientôt les vacances avec ma famille ») et du 04/08/2026, en réponse à `@apicard1` (« Ces vacances nous ont vraiment fait du bien »), https://mastodon.social/@annabelle_67
+[^gps-alain]: Métadonnées de la photo du site d'Alain (https://app.alainpicard-traduction.workers.dev/alain.png) : GPS 40,08013 N / 20,1383 E (Gerhot, Gjirokastër, Albanie), altitude 120 m, 30/07/2026 11:32:45 UTC, iPhone (iOS 26.1). `Preuves/alain-picard_site_photo.png`, `Preuves/alain-picard_site_photo_metadonnees-gps_2026-12-06.txt`
+[^post-supprime]: Post Mastodon d'`@apicard1` du 30/07/2026 12:48 UTC, supprimé depuis, récupéré par la Wayback Machine (capture du 30/07/2026 13:39), https://web.archive.org/web/20260730133922/https://mastodon.social/@apicard1/117009002092709312. `Preuves/alain-picard_mastodon_post-supprime-selfie-vacances_2026-07-30.png`
+[^osm-albanie]: OpenStreetMap (OSRM), Mundolsheim à Gjirokastër : 1 899 km, environ 24 h de route (aller).
+[^faux-comptes]: https://mastodon.social/@tatianapicard, https://mastodon.social/@marymcaly23 (comptes créés le 02/12/2026). `Preuves/marymcaly23_mastodon_photo-citroen-bleue-j-adore-conduire_2026-12-02.jpg`
