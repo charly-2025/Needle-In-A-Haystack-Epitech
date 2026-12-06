@@ -1052,7 +1052,7 @@
 		},
 		{
 			"type": "text",
-			"text": "**Messages cachés dans la vidéo**\nSpectrogramme du son : \"You are already dead\", \"We are the antivirus\".\n1:26 à 1:32 : 20 symboles dans le coin de l'écran. Chaque symbole = un des 8 triangles d'un carré + un point à 3 positions (24 signes possibles). Alphabet inconnu, pas déchiffré.\n1:51 (2 images) : 10 lignes de lettres avec des petits chiffres (A0, M1, S3...), lisibles presque en entier, pas déchiffrées.\n1:58 (2 images) : texte chiffré sur 6 lignes, lisible en partie.\n\nMéthode : ffmpeg (spectrogramme, image par image)\nDate : 06/12/2026\nPar Baptiste",
+			"text": "**Messages cachés dans la vidéo**\nSpectrogramme du son : \"You are already dead\", \"We are the antivirus\".\n1:26 à 1:32 : 20 symboles dans le coin de l'écran. Chaque symbole = un des 8 triangles d'un carré + un point à 3 positions (24 signes possibles). Alphabet inconnu, pas déchiffré.\n1:51 (2 images) : 10 lignes de lettres avec des petits chiffres (A0, M1, S3...), lisibles presque en entier, pas déchiffrées.\n1:58 (2 images) : texte chiffré sur 6 lignes, lisible en partie.\n0:32 à 0:55 : lumière qui clignote dans la main gauche, en Morse : \"2015 THERE WILL BE THREE\" (répété).\nTextes très brefs : 24-X (0:09), 07-G (0:10), 06-F (0:11), 23-W (1:15), chiffres en miroir (0:28), grille de flèches (1:26).\n\nMéthode : ffmpeg (spectrogramme, image par image, luminosité de la main image par image)\nDate : 06/12/2026\nPar Baptiste",
 			"id": "on-2",
 			"x": 4970,
 			"y": 960,
