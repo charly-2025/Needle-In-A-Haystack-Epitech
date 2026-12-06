@@ -1,0 +1,11 @@
+[PNG]           Software                        : iOS 26.1
+[XMP-xmp]       CreatorTool                     : 26.5.2
+[GPS]           GPSVersionID                    : 2.3.0.0
+[GPS]           GPSLatitude                     : 40 deg 4' 48.45"
+[GPS]           GPSLongitude                    : 20 deg 8' 17.89"
+[GPS]           GPSAltitude                     : 120 m
+[GPS]           GPSTimeStamp                    : 11:32:45
+[GPS]           GPSDateStamp                    : 2026:07:30
+[Composite]     ImageSize                       : 324x368
+[Composite]     GPSDateTime                     : 2026:07:30 11:32:45Z
+[Composite]     GPSPosition                     : 40 deg 4' 48.45", 20 deg 8' 17.89"
