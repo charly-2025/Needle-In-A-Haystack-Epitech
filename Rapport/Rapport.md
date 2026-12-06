@@ -50,6 +50,7 @@ Entourage : Jean Benoit, voisin, qui dit noter « TOUT depuis des mois » la nui
 | 14/08/2026       | Annabelle : son frère n'a pas le permis                  | [^sans-permis]                 |
 | 31/08/2026       | Annabelle « ENCORE » en crise de somnambulisme           | [^somnambulisme]               |
 | 05/09/2026       | Annabelle soupçonne un vol de carburant                  | [^vol-carburant]               |
+| 08/09/2026       | Camille crée son compte IRC `Cam_Code_90` (23:03) et met en ligne sa page .onion (23:54) | [^irc-info] [^onion] |
 | 09 et 10/09/2026 | Conversation `#secret` : aveux de Camille                | [^irc-secret]                  |
 | Date inconnue    | Camille retourne au « haunted hotel » avec la voiture    | [^irc-secret]                  |
 
@@ -84,7 +85,7 @@ Aucune source ne montre Annabelle au volant : c'est une hypothèse.
 - **Camille a-t-il pris la voiture plus de 2 fois ?** Sa version change (« c'est qu'une fois », puis « les 2 seules fois »)[^irc-secret]. Le siège et la radio déréglés font penser à un autre conducteur qu'Annabelle[^mail], et 3 de ses 8 infractions passées ont eu lieu entre 0 h et 6 h[^permis]. Cela pèse contre l'hypothèse du somnambulisme comme seule explication du reste.
 - Camille dit à Charles « ta soeur a emmené sa voiture au garage », alors que d'après le mail c'est Annabelle qui l'a emmenée[^irc-secret] [^mail].
 - `driftptr` signe ses commits `driftptr@proton.me`, alors que le CV de Charles donne `chrlspicard@proton.me` : le lien entre les deux reste probable, pas prouvé[^gh-driftptr] [^cv-charles].
-- Le pastebin cité par Camille : non trouvé[^irc-secret]. Le seul pastebin trouvé, celui d'Alain (03/08, liste d'outils de traduction), n'a pas de rapport avec l'affaire[^paste-alain].
+- Le pastebin cité par Camille : non trouvé[^irc-secret]. Aucune source accessible ne le donne : la vidéo est une copie identique de « 11B-X-1371 »[^11b], la page .onion n'est qu'un lecteur vidéo sans commentaire ni lien (`robots.txt` et `sitemap.xml` absents)[^onion], et le serveur IRC n'affiche que son message d'accueil, sans sujet de salon[^irc-info]. Le seul pastebin trouvé, celui d'Alain (03/08, liste d'outils de traduction), n'a pas de rapport avec l'affaire[^paste-alain].
 - Les notes nocturnes du voisin Jean Benoit : non publiées à notre connaissance[^vol-carburant].
 - **La voiture pendant les vacances** : le couple était en Albanie fin juillet[^gps-alain] [^vacances]. Si la voiture est restée à Mundolsheim, Camille, qui vit à la maison, l'avait à disposition pendant environ deux semaines, ce qui pourrait expliquer une partie des kilomètres. Si elle est partie avec eux, le trajet (1 899 km aller, environ 3 800 km aller-retour[^osm-albanie]) pèserait aussi dans l'usure. Aucune source ne permet de trancher.
 - **Le post supprimé d'Alain** : le 30/07, il publie un selfie de vacances (« Ça fait du bien de déconnecter un peu du boulot. Mais qui est sur Mastodon fin juillet ? #vacances ») puis le supprime. Sandrine Keller y avait répondu « ça te va bien, et mes photos tu as aimé ? », et Alain « Elles sont très bien, ça m'a fait très plaisir ! » ; ces deux réponses sont toujours visibles[^post-supprime] [^keller]. La raison de la suppression est inconnue. Ils exercent le même métier (localisation) : rien ne montre un lien autre que professionnel.
@@ -109,7 +110,7 @@ Consultées du 24/11/2026 au 06/12/2026. Captures dans `Preuves/`.
 [^gh-camille]: https://github.com/Cam-Code-90
 [^repo-irc]: https://github.com/Cam-Code-90/irc-ufotopia (historique des commits)
 [^script]: https://ufotopia.fr/script.js
-[^irc-info]: irc.ufotopia.fr, NickServ INFO et ChanServ INFO (`ell1macipher`, `driftptr`, `Cam_Code_90`)
+[^irc-info]: irc.ufotopia.fr, NickServ INFO et ChanServ INFO (`ell1macipher`, `driftptr`, `Cam_Code_90` créé le 08/09/2026 21:03 UTC) ; `/MOTD`, `/LIST` et `/TOPIC` consultés le 06/12/2026 (message d'accueil seul, aucun sujet de salon)
 [^irc-secret]: irc.ufotopia.fr, salon `#secret`, 09/09/2026 23:52 au 10/09/2026 00:29. `Preuves/irc-ufotopia_chat-cam-driftptr_2026-09-09_2-second-canal-aveu-eclipse.png`, `Preuves/irc-ufotopia_chat-cam-driftptr_2026-09-10_3-alias-ell1macipher.png`
 [^permis]: Lettre de retrait de permis de Camille MARTIN (lien OneDrive partagé dans `#secret`). `Preuves/camille_onedrive-driftptr_lettre-retrait-permis_2019.jpeg`
 [^gh-driftptr]: https://github.com/driftptr (dépôt dev-tools, `sync_paths.py`)
@@ -121,7 +122,7 @@ Consultées du 24/11/2026 au 06/12/2026. Captures dans `Preuves/`.
 [^keller]: https://mastodon.social/@s_keller, https://bsky.app/profile/san-keller.bsky.social, https://gram.social/sandrine-k
 [^insta]: https://www.instagram.com/cam_90/
 [^osm]: OpenStreetMap (OSRM), Mundolsheim à Wolxheim : 20,6 km.
-[^onion]: `qqugltfnewk5mmetrmjnsugoeh5ycsphly6jrblpg6exkivcesyovgid.onion` (adresse donnée dans `#secret`). `Preuves/onion_*`
+[^onion]: `qqugltfnewk5mmetrmjnsugoeh5ycsphly6jrblpg6exkivcesyovgid.onion` (adresse donnée dans `#secret`). Page de 777 octets, en ligne depuis le 08/09/2026 21:54 UTC (en-têtes `Last-Modified` et `ETag`), consultée le 06/12/2026. `Preuves/onion_*`
 [^11b]: https://en.wikipedia.org/wiki/11B-X-1371
 [^vacances]: Posts Mastodon d'Annabelle du 21/07/2026 (« Bientôt les vacances avec ma famille ») et du 04/08/2026, en réponse à `@apicard1` (« Ces vacances nous ont vraiment fait du bien »), https://mastodon.social/@annabelle_67
 [^gps-alain]: Métadonnées de la photo du site d'Alain (https://app.alainpicard-traduction.workers.dev/alain.png) : GPS 40,08013 N / 20,1383 E (Gerhot, Gjirokastër, Albanie), altitude 120 m, 30/07/2026 11:32:45 UTC, iPhone (iOS 26.1). `Preuves/alain-picard_site_photo.png`, `Preuves/alain-picard_site_photo_metadonnees-gps_2026-12-06.txt`
